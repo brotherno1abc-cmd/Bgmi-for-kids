@@ -1,0 +1,6 @@
+{
+  "name": "Warehouse TDM 3D",
+  "description": "Fast-paced 4v4 3D team deathmatch shooter in a sunlit warehouse arena with a natural vegetation perimeter, AI squad bots, and custom GLB/GLTF/ZIP character presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

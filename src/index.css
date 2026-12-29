@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0e1419;
+    color: #f4f7fa;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-surface {
+  background: rgba(15, 22, 29, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.touch-surface {
+  touch-action: none;
+}
+
+.touch-control-btn {
+  background: rgba(15, 22, 29, 0.72);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  color: #f8fafc;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.36);
+  transition: transform 0.08s ease, background-color 0.1s ease, border-color 0.1s ease;
+}
+
+.touch-control-btn:active,
+.touch-control-btn[data-active='true'] {
+  background: rgba(245, 158, 11, 0.55);
+  border-color: #fcd34d;
+  transform: scale(0.94);
+}
+
+.fire-control-btn {
+  background: radial-gradient(circle at 35% 32%, rgba(239, 68, 68, 0.9), rgba(153, 27, 27, 0.86));
+  border: 2.5px solid rgba(254, 202, 202, 0.75);
+  box-shadow: 0 6px 22px rgba(185, 28, 28, 0.55);
+  transition: transform 0.08s ease, border-color 0.1s ease, filter 0.1s ease;
+}
+
+.fire-control-btn:active,
+.fire-control-btn[data-active='true'] {
+  border-color: #fde68a;
+  filter: brightness(1.18);
+  transform: scale(0.95);
+}
+
+@keyframes killFeedEnter {
+  from {
+    transform: translateX(18px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.kill-feed-enter {
+  animation: killFeedEnter 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.damage-vignette {
+  background: radial-gradient(circle at center, transparent 46%, rgba(210, 32, 32, 0.72) 100%);
+}
